@@ -7,8 +7,8 @@ from linebot.v3.webhooks import JoinEvent
 app = Flask(__name__)
 
 # 從 LINE Developers 後台取得
-CHANNEL_SECRET = '73c69102108a689a8247b7ad8644712f'
-CHANNEL_ACCESS_TOKEN = 'w5WjSKXMNI6PfeSurUPFK5sWus2MUs60SY+voH/0uIvInxqJmam1KLjRBOFAkX/ukHwOUjnZ/MGXhJUoPtu45NiL6N+Ld9driyqI336R+wpE95igjWwLTgGT1oMuSh9o9dnBNx9FOfzw8RwYy3LJMQdB04t89/1O/w1cDnyilFU='
+CHANNEL_SECRET = ''
+CHANNEL_ACCESS_TOKEN = ''
 
 configuration = Configuration(access_token=CHANNEL_ACCESS_TOKEN)
 handler = WebhookHandler(CHANNEL_SECRET)

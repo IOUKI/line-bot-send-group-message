@@ -1,7 +1,7 @@
 from linebot.v3.messaging import Configuration, ApiClient, MessagingApi, TextMessage, PushMessageRequest
 
-CHANNEL_ACCESS_TOKEN = 'w5WjSKXMNI6PfeSurUPFK5sWus2MUs60SY+voH/0uIvInxqJmam1KLjRBOFAkX/ukHwOUjnZ/MGXhJUoPtu45NiL6N+Ld9driyqI336R+wpE95igjWwLTgGT1oMuSh9o9dnBNx9FOfzw8RwYy3LJMQdB04t89/1O/w1cDnyilFU='
-GROUP_ID = 'C71e394ffd71f9629dfce97c021fa161a'
+CHANNEL_ACCESS_TOKEN = ''
+GROUP_ID = ''
 
 # 設定 API 客戶端
 configuration = Configuration(access_token=CHANNEL_ACCESS_TOKEN)
